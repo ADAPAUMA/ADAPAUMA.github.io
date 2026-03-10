@@ -136,7 +136,7 @@ window.addEventListener('scroll', updateActiveNav);
 updateActiveNav();
 
 // ---- TYPING ROLE EFFECT ----
-const roles = ['Full Stack Developer', 'ML Enthusiast', 'Backend Developer', 'Problem Solver', 'Quick Learner'];
+const roles = ['Data Analyst', 'Web Developer', 'ML Enthusiast', 'Backend Developer', 'Problem Solver'];
 let roleIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
